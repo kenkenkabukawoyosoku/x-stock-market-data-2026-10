@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-11-29 23:04 JST — Claude（定期実行） — posts/2026-11-29_us を判定（予想0件・除外2件）。G36 終了（復元不可）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-11-29_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 857d05b`: Grok のコミット 6fe1d89 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は **6件中5件**（KimizqSmile は直近投稿なし）、投稿5件。Grok の記録の「→ Claude」に「FrankCurzio のスレッドは一部のみ収集」とあるが、今回の FrankCurzio の投稿は1件で単独の投稿（スレッドの一部ではない）。11/28 22:00 の US は届かないままだった。
+  - 検証: `validate_posts.py` 5/5。`validate_predictions.py` 132/132 OK。
+  - 抽出（5件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-11-29.jsonl`、新規）: FrankCurzio の「9〜12か月後に株はずっと高い」（no_instrument、S&P 500 全体の話。指数の ETF 置き換えは人の判断待ち）、rubicon59 CRDO（no_horizon_no_target）。
+    - 対象外: utbuffett ×2（クレームの紹介、note 告知）、nobutaro_mane（大手テック7社のオフバランス債務の話。相場全体のリスクの感想で、銘柄ごとの方向・期間なし）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G36 を「終了（復元不可）」**（Grok の記録で「元の post_id が残っておらず復元不可」。11/27 の US は欠けたまま）。G37 は Grok が「JP のため対象外（collected_at は実際の時刻を使用）」としているので、次の JP で確かめるまで未着手のまま。
+
 ### 2026-11-29 09:05 JST — Claude（定期実行） — posts/2026-11-29_jp を判定（予想0件・除外0件）。G37 を追加
 
 - **コミット**: このコミット
