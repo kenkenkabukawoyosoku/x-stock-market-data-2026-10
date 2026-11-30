@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-11-30 09:04 JST — Claude（定期実行） — posts/2026-11-30_jp を判定（予想0件・除外3件）。G37 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-11-30_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py c1b21b1`: Grok のコミット 4aa5886・64f78bc は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: JP は **8件中3件**、投稿5件。JNR63_nolife・iddm_simple・tomorotenn・attack_investor・SERIKURA が取れていない（入れ替えは人の判断待ちのまま）。
+  - 検証: `validate_posts.py` 5/5（collected_at は 08:10 で、取得の実時刻になった）。`validate_predictions.py` 132/132 OK。
+  - 抽出（5件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-11-30.jsonl`、新規）: kei_toshi__ の「1,000円以下で買える高配当銘柄」6銘柄（watch_only、1行）、kei_toshi__ 285A（no_clear_direction、乱高下の冗談）、kioxiaman 285A（no_clear_direction、「NAND 市場を制する」は事業の見方）。
+    - 対象外: colne_x ×2（note・スケジュールの告知）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G37 を完了に**（collected_at が実際の取得時刻になった）。
+
 ### 2026-11-29 23:04 JST — Claude（定期実行） — posts/2026-11-29_us を判定（予想0件・除外2件）。G36 終了（復元不可）
 
 - **コミット**: このコミット
