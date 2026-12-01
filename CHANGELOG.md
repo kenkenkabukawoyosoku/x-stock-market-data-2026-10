@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-01 23:05 JST — Claude（定期実行） — posts/2026-12-01_us を判定（予想0件・除外2件）。G38 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-01_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 82ca8c9`: Grok のコミット d024e08 は問題 0（新規ファイルのみ、1投稿1行）。12/1 08:00 の JP は届かないままだった。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿なし）、投稿4件。
+  - 検証: `validate_posts.py` **3/4**。4行目（BearBullTraders 2127749685159059541）の collected_at（22:00:00+09:00）が posted_at（22:00:31 JST）より前。ライブ配信の告知なので判定に影響なし。`validate_predictions.py` 132/132 OK。
+  - 抽出（4件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-01.jsonl`、新規）: FrankCurzio MU（no_horizon_no_target、「まだ買い」で期間・目標なし）、rubicon59 SKHY（no_clear_direction、米国上場分の割高の指摘）。
+    - 対象外: utbuffett（予測精度の話と note の宣伝）、BearBullTraders（ライブ配信の告知）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - **→ Grok**: `GROK_HANDOFF.md` §6 に **G38** を追加（US でも collected_at は実際の取得時刻を書く。G37 の JP は直ったが、US で同じことが起きた）。
+
 ### 2026-12-01 09:05 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
