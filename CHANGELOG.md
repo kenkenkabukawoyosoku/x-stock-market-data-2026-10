@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-02 23:04 JST — Claude（定期実行） — posts/2026-12-02_us を判定（予想0件・除外2件）。G38 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-02_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py ecb7ab1`: Grok のコミット f7e45b2 は問題 0（新規ファイルのみ、1投稿1行）。JP は 12/1・12/2 の 08:00 とも届かないままだった。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿なし）、投稿5件。
+  - 検証: `validate_posts.py` 5/5（collected_at は 22:10 で、取得の実時刻になった）。`validate_predictions.py` 132/132 OK。
+  - 抽出（5件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-02.jsonl`、新規）: FrankCurzio VIVO（third_party_view、自社株を買った CEO の紹介。6銘柄のリストのうち1番目だけ届いたが、同じ形式の紹介なので続きは頼まない）、rubicon59 NVDA（no_horizon_no_target、「安全域が大きく上値余地も大きい」で期間・目標なし）。
+    - 対象外: utbuffett（ETF の提案の雑談）、nobutaro_mane（金利5%の受け止め方の問いかけ）、BearBullTraders（バフェットの手紙の感想）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G38 を完了に**（US でも collected_at が実際の取得時刻になった）。
+
 ### 2026-12-02 09:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
