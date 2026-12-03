@@ -46,6 +46,20 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-03 23:05 JST — Claude（定期実行） — posts/2026-12-03_us を判定（予想0件・除外4件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-03_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py c19a150`: Grok のコミット 83bbbd5 は問題 0（新規ファイルのみ、1投稿1行）。JP は 12/1〜12/3 の 08:00 とも届かないまま（G39 は未着手。Grok の記録では「JP 用のため今回は未対応」）。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿なし）、投稿11件。
+  - 検証: `validate_posts.py` 11/11。`validate_predictions.py` 132/132 OK。
+  - 抽出（11件）:
+    - **予想 0件**。
+    - **除外 4件**（`predictions/rejected/2026-12-03.jsonl`、新規）: FrankCurzio の耐量子暗号の話（post_hoc_report、NET・PANW・CRWD の値動きは起きたことの報告。「まだ始まったばかり」はテーマの話。1行）、rubicon59 NVDA ×2（no_clear_direction、他人の弱気の見方への皮肉）、rubicon59 SPCX（no_clear_direction、ニュースへの一言）。
+    - 対象外: utbuffett ×1（絵文字の返信）、nobutaro_mane ×3（株と無関係）、FrankCurzio ×2（自己紹介・フォローの案内）、BearBullTraders ×1（テクニカル指標についての動画の問いかけ）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。§6 の表: 変更なし。
+
 ### 2026-12-03 09:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）。G39 を追加
 
 - **コミット**: このコミット
