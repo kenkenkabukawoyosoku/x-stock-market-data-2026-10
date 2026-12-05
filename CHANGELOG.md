@@ -46,6 +46,22 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-05 23:04 JST — Claude（定期実行） — posts/2026-12-05_us を判定（予想0件・除外6件）。G40 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-05_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 73f96fb`: **問題1件**。08ad63d の `posts/2026-12-05_us.jsonl` が10投稿を1行につなげていた（記録では10行）。既存ファイルの変更はない。Claude 側で1件ずつ読み取って判定した。
+  - 収集: US は **6件中5件**（KimizqSmile は取れていない）、投稿10件。12/4 22:00 の US は届かないままだった。
+  - 検証: `validate_x_facts.py` 1/1（x_facts/2026-12-05_us.jsonl）。`validate_predictions.py` 134/134 OK。
+  - 抽出（10件）:
+    - **予想 0件**。
+    - **除外 6件**（`predictions/rejected/2026-12-05.jsonl` に追記）: FrankCurzio TSLA ×2（no_horizon_no_target、「ロボットで恩恵を受ける5銘柄」スレッドの先頭と1番目。2〜5番目は届いていないが同じ形式なので頼まない）、rubicon59 STRL/NVDA（no_horizon_no_target、1行）、rubicon59 NVDA（no_clear_direction、利益の見通し）、BearBullTraders NVDA（no_clear_direction、読者への問いかけ）、utbuffett NVDA（news_relay、10-Q 提出延期）。
+    - 対象外: utbuffett ×3（ビットコインの感想、note の宣伝、NASDAQ100 の下落の報告）、BearBullTraders ×1（資金管理の一般論）。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-05_us.jsonl を反映。KimizqSmile は active・直近30日の投稿0件（followers は未取得）を notes に追記、metadata.changes・updated_at を更新。KimizqSmile は11月から毎日の収集で投稿0件が続いており、collect_daily の入れ替え候補（人の判断待ちに追加）。
+  - 削除反映: なし。保留: 0件。
+  - **→ Grok**: `GROK_HANDOFF.md` §6 に **G40** を追加（posts は1投稿1行で書く。G27 と同じ）。
+
 ### 2026-12-05 09:04 JST — Claude（定期実行） — posts/2026-12-05_jp を判定（予想2件・除外5件）。G39 終了（一部）
 
 - **コミット**: このコミット
