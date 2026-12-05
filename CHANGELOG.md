@@ -46,6 +46,24 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-05 09:04 JST — Claude（定期実行） — posts/2026-12-05_jp を判定（予想2件・除外5件）。G39 終了（一部）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-05_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 3264537`: Grok のコミット 5fd6db6 は問題 0（新規ファイルのみ、1投稿1行）。**JP の収集が再開**（12/1〜12/4 は届いていなかった）。12/4 22:00 の US は届かないままだった。
+  - 収集: JP は **8件中4件**、投稿12件（12/3〜12/4 の投稿）。JNR63_nolife・iddm_simple・tomorotenn・attack_investor は今回も取れていない。Grok の記録の「→ Claude」は「12/3-4 をカバー。全体のギャップ是正は別途必要かも」。12/1〜12/2 の JP は欠けたまま。
+  - 検証: `validate_posts.py` 12/12。`validate_predictions.py` **134/134** OK。
+  - 抽出（12件）:
+    - **予想 2件**（`predictions/raw/2026-12-05.jsonl`、新規）: SERIKURA 285A long ×2。
+      - 2128781752995123458: 「キオクシアは12000はAIラインになる目標値」→ target_price 12,000（point）、target_only。
+      - 2128841489178612187: 「信用の空売りは月曜まで動けず、ザラ場で買い戻しの上昇で買わされる」→ 次の取引日（12/7）の上昇と読んで 1d・inferred。
+      - 同じ著者・同じ銘柄・同じ方向だが期間が違うので別レコード（reiteration にしない）。
+    - **除外 5件**（`predictions/rejected/2026-12-05.jsonl`、新規）: colne_x 285A ×2（no_clear_direction「待っていた IR」、news_relay 自社株買いの速報）、kei_toshi__ 7203（no_horizon_no_target、「最強」「割安」で期間・目標なし）、kioxiaman SNDK ×2（post_hoc_report）。
+    - 対象外: kei_toshi__ ×2（挨拶、日経平均の下落への一言）、kioxiaman ×1（キオクシアの値動きの冗談）、colne_x ×2（米指標と相場全体の話、ポジションの近況）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G39 を「終了（一部）」**（JP は再開、12/3〜12/4 分は届いた。12/1〜12/2 分は欠けたまま）。
+
 ### 2026-12-04 23:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
