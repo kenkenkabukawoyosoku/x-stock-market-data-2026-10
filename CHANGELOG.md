@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-06 23:04 JST — Claude（定期実行） — posts/2026-12-06_us を判定（予想0件・除外3件）。G40・G41 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-06_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 444bd05`: Grok のコミット 1f1b1e2 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は **6件中6件**（KimizqSmile は投稿0件）、投稿7件。
+  - 検証: `validate_posts.py` 7/7、`validate_x_facts.py` 1/1。`validate_predictions.py` 135/135 OK。
+  - 抽出（7件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-12-06.jsonl` に追記）: FrankCurzio CRWV（no_horizon_no_target、「売られすぎで買い」で期間・目標なし）、rubicon59 NVDA/STRL（no_horizon_no_target、1行）、rubicon59 FIX/STRL（post_hoc_report、25年前からの値上がりの話、1行）。
+    - 判定済み: BearBullTraders 2128956484453347458（NVDA のレンジの問いかけ）は 12/5 の posts にもあり判定済み。
+    - 対象外: utbuffett ×3（note の告知 ×2、日銀の利上げ方針のリークへの一言）。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-06_us.jsonl を反映（KimizqSmile は active・直近30日の投稿0件が続く。notes・metadata.changes・updated_at を更新）。collect_daily の入れ替えは人の判断待ちのまま。
+  - 削除反映: なし。保留: 0件。
+  - §6 の表: **G40・G41 を完了に**（この回は1投稿1行、仮の中身のファイルなし）。
+
 ### 2026-12-06 09:04 JST — Claude（定期実行） — posts/2026-12-06_jp_3 を判定（予想1件・除外4件）。G41 を追加
 
 - **コミット**: このコミット
