@@ -46,6 +46,22 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-06 09:04 JST — Claude（定期実行） — posts/2026-12-06_jp_3 を判定（予想1件・除外4件）。G41 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-06_0800_jp.md`、`logs/grok/2026-12-06_0800_jp_2.md`（どちらも仮の中身）、`logs/grok/2026-12-06_0800_jp_3.md`
+- **やったこと**:
+  - `check_grok_commits.py 037c3f3`: **問題5件**。28779d8・8b7b142 の posts/2026-12-06_jp.jsonl・`_2` と logs の `.md`・`_2.md` が仮の文字列（PLACEHOLDER…）。54e9391 の `_3` は10投稿が1行につながっていた。既存ファイルの変更はない。`_3` を Claude 側で1件ずつ読み取って判定した。12/5 22:00 の US は届かないままだった。
+  - 収集: Grok の記録では JP は **8件中8件**、投稿10件（実際は colne_x・kei_toshi__・SERIKURA・kioxiaman の4人分）。
+  - 検証: `validate_predictions.py` **135/135** OK。
+  - 抽出（10件）:
+    - **予想 1件**（`predictions/raw/2026-12-06.jsonl`、新規）: kei_toshi__ 8766 long。「今後株価1,000円に上がっていくと思ってる」→ target_price 1,000（point）、target_only、stated_price_at_post 605.1。
+    - **除外 4件**（`predictions/rejected/2026-12-06.jsonl`、新規）: kei_toshi__ の今週積み上げた9銘柄（post_hoc_report、1行）、colne_x 3350（no_horizon_no_target、「ある程度は買います」）、SERIKURA の来週の胸熱銘柄10銘柄（watch_only、1行）、kioxiaman SNDK（no_clear_direction）。
+    - 判定済み: SERIKURA 2128841489178612187（PTS のキオクシア）は 12/5 の posts にもあり、`predictions/raw/2026-12-05.jsonl` で記録済み（今回の版も同じ本文）。
+    - 対象外: colne_x ×2（返信、BTC と AI の話）、kei_toshi__ ×1（挨拶）、SERIKURA ×1（「この規模の自社株買いは凄い」）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - **→ Grok**: `GROK_HANDOFF.md` §6 に **G41** を追加（仮の中身のファイルを作らない。1投稿1行）。
+
 ### 2026-12-05 23:04 JST — Claude（定期実行） — posts/2026-12-05_us を判定（予想0件・除外6件）。G40 を追加
 
 - **コミット**: このコミット
