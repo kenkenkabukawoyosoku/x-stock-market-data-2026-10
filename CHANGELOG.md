@@ -46,6 +46,22 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-07 09:04 JST — Claude（定期実行） — posts/2026-12-07_jp を判定（予想0件・除外3件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-07_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 109e74c`: Grok のコミット 94e4e57 は問題 0（新規ファイルのみ、1投稿1行、仮の中身のファイルなし。G41 の JP 側も直ったことを確認）。
+  - 収集: JP は **8件中4件**、投稿8件。JNR63_nolife・iddm_simple・tomorotenn・attack_investor は今回も取れていない（入れ替えは人の判断待ちのまま）。
+  - 検証: `validate_posts.py` 8/8。`validate_predictions.py` 135/135 OK。
+  - 抽出（8件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-12-07.jsonl`、新規）: kei_toshi__ 3003（no_horizon_no_target、配当・優待の紹介）、kei_toshi__ の今週集めたい8銘柄（watch_only、1行）、kioxiaman NVDA（news_relay）。
+    - 判定済み: SERIKURA の来週の胸熱銘柄（2129022662437650767）は 12/6 で判定済み。
+    - 対象外: colne_x ×2（note 告知、投資の心構え）、kei_toshi__ ×1（挨拶）、kioxiaman ×1（キオクシアの自社株買いをめぐる冗談）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。§6 の表: 変更なし。
+  - 評価の予定（記録のみ）: 12/5 の SERIKURA 285A long（1d、2128841489178612187）は今日 12/7 が対象日。
+
 ### 2026-12-06 23:04 JST — Claude（定期実行） — posts/2026-12-06_us を判定（予想0件・除外3件）。G40・G41 完了
 
 - **コミット**: このコミット
