@@ -46,6 +46,20 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-08 09:04 JST — Claude（定期実行） — posts/2026-12-08_jp を判定（予想1件・除外3件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-08_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 7a44857`: Grok のコミット 04cdece は問題 0（新規ファイルのみ、1投稿1行）。12/7 22:00 の US は届かないままだった。
+  - 収集: JP は **8件中4件**、投稿5件。JNR63_nolife・iddm_simple・tomorotenn・attack_investor は今回も取れていない（入れ替えは人の判断待ちのまま）。
+  - 検証: `validate_posts.py` 5/5。`validate_predictions.py` **136/136** OK。
+  - 抽出（5件）:
+    - **予想 1件**（`predictions/raw/2026-12-08.jsonl`、新規）: SERIKURA 285A long。「明日の寄り付きが10000以下の特売りスタートなら狙い目。寄り底からまず10000までのリバ獲り」→ entry_condition「2026-12-08 の寄り付きが 10,000円未満」、target_price 10,000（point）、1d・explicit。条件を満たさなければ評価で void の想定。
+    - **除外 3件**（`predictions/rejected/2026-12-08.jsonl`、新規）: SERIKURA 285A（no_clear_direction、手仕舞いの目安）、kei_toshi__ 8306（no_clear_direction、迷っているだけ）、kioxiaman 285A（third_party_view、岩井コスモのレーティングの紹介）。
+    - 対象外: colne_x ×1（Bloomberg の記事への不満）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。§6 の表: 変更なし。
+
 ### 2026-12-07 23:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
