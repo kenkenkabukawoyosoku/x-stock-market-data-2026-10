@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-08 23:04 JST — Claude（定期実行） — posts/2026-12-08_us_2 を判定（予想0件・除外2件）。削除1件を反映、G42 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-08_2200_us.md`（仮の中身）、`logs/grok/2026-12-08_2200_us_2.md`
+- **やったこと**:
+  - `check_grok_commits.py 4b246c9`: **問題4件**。eea7b1a の posts・logs・x_facts・deletions の4ファイルが仮の中身（`$(cat /tmp/posts_content.jsonl)` など）。1948bf0 の `_2` 4ファイルは正しい。既存ファイルの変更はない。`_2` だけを使った。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿6件。12/7 22:00 の US は届かないままだった。
+  - 検証: `validate_posts.py` 6/6、`validate_x_facts.py` 1/1。`validate_predictions.py` 136/136 OK。
+  - 抽出（6件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-08.jsonl` に追記）: FrankCurzio AVAV（no_clear_direction、「まだ hold」）、rubicon59 NVDA/STRL（no_clear_direction、事業の減速は見えないという見方、1行）。
+    - 対象外: utbuffett ×2（note の宣伝、日経平均の報告）、nobutaro_mane ×1（日銀の利上げの話）、BearBullTraders ×1（底打ちを見分けるチェック項目の一般論）。
+  - **削除反映**: deletions/2026-12-08_us_2.jsonl の1件 → `predictions/raw/2026-12-08.jsonl` の SERIKURA 285A long（2129963393578831947、今朝記録した条件付きの予想）の `post_deleted_at` を 2026-12-08T22:05:00+09:00 に。評価は続ける。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-08_us_2.jsonl を反映（KimizqSmile は active・投稿0件が続く）。collect_daily の入れ替えは人の判断待ちのまま。
+  - 保留: 0件。
+  - **→ Grok**: `GROK_HANDOFF.md` §6 に **G42** を追加（仮の中身のファイルを作らない。G41 の完了後に US で再発）。
+
 ### 2026-12-08 09:04 JST — Claude（定期実行） — posts/2026-12-08_jp を判定（予想1件・除外3件）
 
 - **コミット**: このコミット
