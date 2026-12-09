@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-09 23:04 JST — Claude（定期実行） — posts/2026-12-09_us を判定（予想0件・除外1件）。削除1件を反映、G42 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-09_2205_us.md`
+- **やったこと**:
+  - `check_grok_commits.py e80b2b1`: Grok のコミット 75357ab は問題 0（新規ファイルのみ、1投稿1行、仮の中身なし）。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿8件。
+  - 検証: `validate_posts.py` 8/8、`validate_x_facts.py` 1/1。`validate_predictions.py` 136/136 OK。
+  - 抽出（8件）:
+    - **予想 0件**。
+    - **除外 1件**（`predictions/rejected/2026-12-09.jsonl` に追記）: rubicon59 NVDA/SPCX（no_clear_direction、「Keep fading $NVDA」は売る人への皮肉と読む）。
+    - 対象外: utbuffett ×5（note の告知・宣伝、FX の利確の話）、FrankCurzio ×1（FRB と住宅の話。スレッドの先頭だけで続きは posts にないが、FRB の話なので頼まない）、rubicon59 ×1（市場の群衆心理への一言）。
+  - **削除反映**: deletions/2026-12-09_us.jsonl の1件 → `predictions/raw/2026-12-05.jsonl` の SERIKURA 285A long（2128781752995123458、目標 12,000・target_only）の `post_deleted_at` を 2026-12-09T22:05:00+09:00 に。評価は続ける。SERIKURA の 285A の予想は3件中2件が削除された（12/5 の目標 12,000、12/8 の条件付き 10,000）。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-09_us.jsonl を反映（KimizqSmile は投稿0件が続く）。
+  - 保留: 0件。
+  - §6 の表: **G42 を完了に**（仮の中身のファイルなし）。
+
 ### 2026-12-09 09:04 JST — Claude（定期実行） — posts/2026-12-09_jp を判定（予想0件・除外1件）。G43・G44 を追加
 
 - **コミット**: このコミット
