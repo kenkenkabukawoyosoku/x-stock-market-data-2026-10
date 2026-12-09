@@ -46,6 +46,22 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-09 09:04 JST — Claude（定期実行） — posts/2026-12-09_jp を判定（予想0件・除外1件）。G43・G44 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-09_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 9831e36`: **問題1件**。116b65a の posts/2026-12-09_jp.jsonl が3投稿を1行につなげていた。既存ファイルの変更はない。Claude 側で1件ずつ読み取って判定した。
+  - 収集: JP は **8件中4件**、投稿3件。Grok の記録の「→ Claude」: 「iddm_simple と attack_investor はユーザー検索で見つからず、凍結または削除の可能性。JNR63_nolife と tomorotenn は投稿なし」。
+  - 検証: `validate_predictions.py` 136/136 OK。
+  - 抽出（3件）:
+    - **予想 0件**。
+    - **除外 1件**（`predictions/rejected/2026-12-09.jsonl`、新規）: kei_toshi__ 8759（no_clear_direction、「集めたくなるが躊躇してる」）。
+    - 対象外: SERIKURA ×1（日経先物・MSQ の話で相場全体）、kioxiaman ×1（「サンディスク劇場開幕」の応援）。
+  - 候補リスト: 変更なし（iddm_simple・attack_investor は x_facts が届いてから status を見直す）。削除反映: なし。保留: 0件。
+  - **→ Grok**: `GROK_HANDOFF.md` §6 に **G43**（1投稿1行。G40 の再発）と **G44**（iddm_simple・attack_investor の account_check）を追加。
+  - **人の判断待ち（更新）**: JP の collect_daily のうち JNR63_nolife・iddm_simple・tomorotenn・attack_investor の4件は 11/7 以降ほぼ取れていない。iddm_simple・attack_investor は凍結・削除の可能性。入れ替えの判断が要る。
+
 ### 2026-12-08 23:04 JST — Claude（定期実行） — posts/2026-12-08_us_2 を判定（予想0件・除外2件）。削除1件を反映、G42 を追加
 
 - **コミット**: このコミット

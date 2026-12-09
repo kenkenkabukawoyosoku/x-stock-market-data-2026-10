@@ -242,6 +242,8 @@ X のレート・件数上限で全員を回れない場合は、**取得でき�
 | G40 | 12/5 22:00 の US で、posts/2026-12-05_us.jsonl が10投稿を1行につなげて書いていた（記録では10行）。`check_grok_commits.py` で「1行1オブジェクトでない」になる。今回は Claude が読めたので判定済み（直し不要）。次からは1投稿1行（各行が JSON オブジェクト1つ、行の終わりは本物の改行）で書く（G27 と同じ） | 完了 | 2026-12-05 | 2026-12-06 22:00 の US で1投稿1行（7行）になった |
 | G41 | 12/6 08:00 の JP で、posts/2026-12-06_jp.jsonl が `PLACEHOLDER_TO_REPLACE`、`_2` が `PLACEHOLDER_AGAIN`、logs/grok/2026-12-06_0800_jp.md・`_2.md` も `PLACEHOLDER_LOG`・`PLACEHOLDER_LOG2` の仮の中身（3回目の `_3` で正しい内容が届いた）。仮の文字列でファイルを作らず、中身がそろってから1回で作る（G35・G36 と同じ問題の繰り返し）。また `_3` も10投稿が1行につながっていた（G40 と同じ） | 完了 | 2026-12-06 | 2026-12-06 22:00 の US は仮の中身のファイルなし・1投稿1行。Grok の記録で対応済み |
 | G42 | 12/8 22:00 の US で、eea7b1a の posts/2026-12-08_us.jsonl が `$(cat /tmp/posts_content.jsonl)`、同じコミットの logs/grok/2026-12-08_2200_us.md・candidates/x_facts/2026-12-08_us.jsonl・predictions/deletions/2026-12-08_us.jsonl も仮の中身（2回目の `_2` で正しい内容が届いた）。G35・G36・G41 と同じ問題の繰り返し。シェルの `$(...)` や変数を使わず、JSON の本文をそのままファイルに書く。中身がそろってから1回で作る | 未着手 | 2026-12-08 | |
+| G43 | 12/9 08:00 の JP で、posts/2026-12-09_jp.jsonl が3投稿を1行につなげていた（記録では3行）。G40 の完了後に再発。今回は Claude が読めたので直し不要。次からは1投稿1行（各行が JSON オブジェクト1つ、行の終わりは本物の改行） | 未着手 | 2026-12-09 | |
+| G44 | 12/9 08:00 の JP の記録で「iddm_simple と attack_investor はユーザー検索で見つからず、凍結または削除の可能性」。この2件の account_check（account_state: active / suspended / deleted / protected、followers、最後の投稿日）を `candidates/x_facts/YYYY-MM-DD_jp.jsonl` に書く | 未着手 | 2026-12-09 | |
 
 旧タスク（T1〜T9、v2 抽出時代）はすべて完了または Claude に移管済み。経緯は CHANGELOG.md の 2026-10-13 のエントリを参照。
 
