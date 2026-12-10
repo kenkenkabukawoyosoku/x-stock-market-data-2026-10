@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-10 23:04 JST — Claude（定期実行） — posts/2026-12-10_us を判定（予想2件・除外3件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-10_2205_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 1b40751`: Grok のコミット 8cfb2e0 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿12件。Grok の記録の「→ Claude」に「旧い §6 未着手（G24 等）は次回以降対応検討」。
+  - 検証: `validate_posts.py` 12/12、`validate_x_facts.py` 1/1。`validate_predictions.py` **138/138** OK。
+  - 抽出（12件）:
+    - **予想 2件**（`predictions/raw/2026-12-10.jsonl`、新規）:
+      - BearBullTraders NVDA long: 「Still holding long LEAPs. Over $150 next year.」→ target 150（lower_bound）、1y（「next year」から inferred）。
+      - FrankCurzio TOL avoid: 返信で「住宅市場には厳しくなる。特に $TOL のような住宅建設会社」→ 売りの推奨ではないので avoid、期間なしで 1m（default）。返信先は posts にない。
+    - **除外 3件**（`predictions/rejected/2026-12-10.jsonl` に追記）: rubicon59 NVDA・AVGO（no_clear_direction、弱気の人への皮肉）、BearBullTraders NVDA（no_clear_direction、10-Q 提出の問いかけ）。
+    - 対象外: utbuffett ×6（note の告知・日経平均や FOMC の報告・絵文字の返信）、nobutaro_mane ×2（株と無関係、Optimus と家事の話）。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-10_us.jsonl を反映（KimizqSmile の followers 929 を初めて取得、投稿0件が続く）。
+  - 削除反映: なし。保留: 0件。§6 の表: 変更なし。
+
 ### 2026-12-10 09:04 JST — Claude（定期実行） — posts/2026-12-10_jp を判定（予想0件・除外1件）。G44 の account_check を反映、G43 完了、G45 を追加
 
 - **コミット**: このコミット
