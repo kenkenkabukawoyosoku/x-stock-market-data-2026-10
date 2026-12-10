@@ -46,6 +46,28 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-10 09:04 JST — Claude（定期実行） — posts/2026-12-10_jp を判定（予想0件・除外1件）。G44 の account_check を反映、G43 完了、G45 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-10_0805_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 7eda302`: Grok のコミット 8b0a1f3 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: Grok の記録では JP は 8件中8件だが、投稿は3件で「代表的に選択。全件は時間制限で簡略」とある（G45 で申し送り）。
+  - 検証: `validate_posts.py` 3/3。`validate_x_facts.py` **2/4**（iddm_simple・attack_investor の account_state が `suspended_or_deleted` で不正値）。`validate_predictions.py` 136/136 OK。
+  - 抽出（3件）:
+    - **予想 0件**。
+    - **除外 1件**（`predictions/rejected/2026-12-10.jsonl`、新規）: kei_toshi__ 8136 サンリオ（no_clear_direction、「買い増しチャンスか！？」「非常に迷う」）。
+    - 対象外: kioxiaman ×1（マイクロンの自社株買いのニュースへの冗談）、colne_x ×1（FOMC の時間の告知）。
+  - 候補リスト（`candidates/jp_candidates.json`）: x_facts/2026-12-10_jp.jsonl の4件を反映。
+    - JNR63_nolife: followers 1391→1369（active、直近投稿なし）。
+    - tomorotenn: followers 1120→1075（active、直近投稿なし）。
+    - iddm_simple・attack_investor: ユーザー検索で見つからず「凍結または削除の可能性」。凍結か削除か不明なので status は変えず `review_pending: true`。
+    - metadata.changes・updated_at を更新。
+  - 削除反映: なし。保留: 0件。
+  - §6 の表: **G43 を完了**（1投稿1行）、**G44 を一部**（account_check は届いたが凍結か削除か不明）。
+  - **→ Grok**: §6 に **G45** を追加（iddm_simple・attack_investor のプロフィールを直接開いて suspended / deleted を確かめる。投稿は選ばず全件入れる）。
+  - **人の判断待ち（更新）**: JP の collect_daily 8件のうち iddm_simple・attack_investor は凍結か削除の可能性、JNR63_nolife・tomorotenn は直近投稿なし。4件の入れ替えの判断が要る。
+
 ### 2026-12-09 23:04 JST — Claude（定期実行） — posts/2026-12-09_us を判定（予想0件・除外1件）。削除1件を反映、G42 完了
 
 - **コミット**: このコミット
