@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-11 23:04 JST — Claude（定期実行） — posts/2026-12-11_us を判定（予想0件・除外3件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-11_2201_us.md`
+- **やったこと**:
+  - `check_grok_commits.py d8e2f23`: 問題1件（b9f16e0 の posts/2026-12-11_us.jsonl の7行目が「1行1オブジェクトでない」）。7行目は `\n` で区切ると JSON 1件として正しく読めるので、本文中の特殊な区切り文字をスクリプトが改行として扱ったものと見る。8件とも読めたので申し送りはしない。12/11 08:00 の JP は届かないままだった。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿8件。
+  - 検証: `validate_x_facts.py` 1/1。`validate_predictions.py` 138/138 OK。
+  - 抽出（8件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-12-11.jsonl`、新規）: rubicon59 NVDA ×2（no_clear_direction、過去の下げとの比較・弱気への皮肉）、BearBullTraders NVDA（no_clear_direction、センチメントの観察と問いかけ）。
+    - 対象外: utbuffett ×4（note の告知・日経平均の報告）、BearBullTraders ×1（ツールの宣伝）。
+  - 候補リスト（`candidates/us_candidates.json`）: x_facts/2026-12-11_us.jsonl を反映（KimizqSmile は変化なし）。
+  - 削除反映: なし。保留: 0件。§6 の表: 変更なし（G45 は未着手のまま）。
+
 ### 2026-12-11 09:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
