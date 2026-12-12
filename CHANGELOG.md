@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-12 09:04 JST — Claude（定期実行） — posts/2026-12-12_jp を判定（予想0件・除外3件）。iddm_simple・attack_investor を inactive に、G44・G45 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-12_0801_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py fdd2391`: Grok のコミット d8f8b4d は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: JP は **8件中4件**、投稿6件。JNR63_nolife・tomorotenn は投稿なし、iddm_simple・attack_investor は見つからない。
+  - 検証: `validate_posts.py` 6/6、`validate_x_facts.py` 2/2。`validate_predictions.py` 138/138 OK。
+  - 抽出（6件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-12-12.jsonl`、新規）: kei_toshi__ の今週積み上げた9銘柄（post_hoc_report、1行）、colne_x 9501（news_relay、東電HD の非公開化案）、kioxiaman 285A（third_party_view、四季報先取り）。
+    - 対象外: colne_x ×1（勉強会の告知）、SERIKURA ×1（「PTSは買い場ではなく売り場」、銘柄なし）、kioxiaman ×1（サンディスクの応援）。
+  - 候補リスト（`candidates/jp_candidates.json`）: x_facts/2026-12-12_jp.jsonl（G45）を反映。iddm_simple・attack_investor は account_state deleted（検索で見つからず、プロフィールはブラウザ 403 で直接確認できず）→ **status を inactive に**（削除はしない）。直接は確かめられていないので review_pending は true のまま。collect_daily はそのまま（外すかは人の判断待ち）。metadata.changes・updated_at を更新。
+  - 削除反映: なし。保留: 0件。
+  - §6 の表: **G44・G45 を完了**。
+  - **人の判断待ち（更新）**: JP の collect_daily 8件のうち iddm_simple・attack_investor は inactive（削除の可能性が高い）、JNR63_nolife・tomorotenn は直近投稿なし。毎日の収集対象の入れ替えを決めてほしい。
+
 ### 2026-12-11 23:04 JST — Claude（定期実行） — posts/2026-12-11_us を判定（予想0件・除外3件）
 
 - **コミット**: このコミット
