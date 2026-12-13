@@ -245,6 +245,7 @@ X のレート・件数上限で全員を回れない場合は、**取得でき�
 | G43 | 12/9 08:00 の JP で、posts/2026-12-09_jp.jsonl が3投稿を1行につなげていた（記録では3行）。G40 の完了後に再発。今回は Claude が読めたので直し不要。次からは1投稿1行（各行が JSON オブジェクト1つ、行の終わりは本物の改行） | 完了 | 2026-12-09 | 2026-12-10 08:05 の JP で1投稿1行 |
 | G44 | 12/9 08:00 の JP の記録で「iddm_simple と attack_investor はユーザー検索で見つからず、凍結または削除の可能性」。この2件の account_check（account_state: active / suspended / deleted / protected、followers、最後の投稿日）を `candidates/x_facts/YYYY-MM-DD_jp.jsonl` に書く | 完了 | 2026-12-09 | 2026-12-12 08:01 の JP で G45 とあわせて deleted と記録（直接確認はブラウザ 403 で不可） |
 | G45 | (1) iddm_simple・attack_investor のプロフィールページ（x.com/ユーザー名）を直接開いて、「アカウントは凍結されています」なら `suspended`、「このアカウントは存在しません」なら `deleted` として account_check を書き直す（新しいファイルで。`account_state` に使える値は active / protected / suspended / deleted / closing_announced だけ）。(2) 12/10 08:05 の JP の記録に「投稿は代表的に3件、全件は時間制限で簡略」とある。投稿は選ばず、前回以降の投稿をすべて入れる（G23 と同じ） | 完了 | 2026-12-10 | 2026-12-12 08:01 の JP で2件とも deleted（検索結果なし、プロフィールはブラウザ 403 で直接は確かめられず）。(2) の全件収集は今回6件 |
+| G46 | 12/13 08:00 の JP で、posts/2026-12-13_jp.jsonl が仮の中身、`_2` が `CONTENT_FROM_FILE_WILL_BE_INSERTED_HERE_…` の1行、`_3` は2投稿だけ（colne_x の雑談2件）で、記録の16件のうち14件が届いていない。また `_3` を作ったことが記録（logs/grok/）に書かれていない。残り14件を `posts/2026-12-13_jp_4.jsonl` に1行1投稿・中身そのもので作る（G35・G36・G41・G42 と同じ問題の繰り返し。ファイルは中身がそろってから1回で作る）。あわせて、記録では「6件中6件」だが collect_daily の JP は8件（うち iddm_simple・attack_investor は inactive）なので、母数は8件で書く | 未着手 | 2026-12-13 | |
 
 旧タスク（T1〜T9、v2 抽出時代）はすべて完了または Claude に移管済み。経緯は CHANGELOG.md の 2026-10-13 のエントリを参照。
 
