@@ -46,6 +46,23 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-14 09:04 JST — Claude（定期実行） — posts/2026-12-13_jp_4・2026-12-14_jp を判定（予想0件・除外5件）。G46 終了（一部）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-14_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 67ac9d3`: Grok のコミット 154fcce は問題 0（新規ファイルのみ、1投稿1行）。12/13 22:00 の US の残り（G47）は届いていない。
+  - 収集: JP は投稿6件（12/14）＋ G46 の回復分3件（12/13）。JNR63_nolife・tomorotenn は検索結果なし。Grok は母数を「active の collect_daily 6件」で書いている（iddm_simple・attack_investor を inactive にしたため。母数の扱いは人の入れ替えの判断とあわせて決める）。
+  - 検証: `validate_posts.py` 9/9。`validate_predictions.py` 138/138 OK。
+  - 抽出（9件）:
+    - **予想 0件**。
+    - **除外 5件**:
+      - `predictions/rejected/2026-12-13.jsonl`（新規）: kei_toshi__ 9434/8766（no_clear_direction、保有株数の目標）、kioxiaman SNDK（news_relay）。
+      - `predictions/rejected/2026-12-14.jsonl`（新規）: kei_toshi__ 9434（no_horizon_no_target、「迷ったら100株集めておいた方がいい」）、kei_toshi__ の今週狙う8銘柄（watch_only、1行）、kioxiaman 285A（third_party_view、JPモルガンのレポート）。
+    - 対象外: colne_x ×4（雑談・サイトの告知など）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G46 を「終了（一部）」**（3件だけ回復、残りは回復不可）。
+
 ### 2026-12-13 23:04 JST — Claude（定期実行） — posts/2026-12-13_us は8件中2件しか届かず（判定0件）。既存ファイルを元に戻し、G47 を追加
 
 - **コミット**: このコミット
