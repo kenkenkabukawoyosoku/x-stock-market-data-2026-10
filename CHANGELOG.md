@@ -46,6 +46,25 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-15 09:04 JST — Claude（定期実行） — posts/2026-12-15_jp を判定（予想0件・除外5件）。G49 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-15_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 76901da`: **問題1件**。ec3f7ed の posts/2026-12-15_jp.jsonl が15投稿を1行につなげていた。既存ファイルの変更はない。Claude 側で1件ずつ読み取って判定した。12/14 の US の残り（G48）は届いていない。
+  - 収集: JP は投稿15件（kei_toshi__・SERIKURA・kioxiaman・colne_x）。記録に「全件収集ではなく主要な直近投稿を収録」。JNR63_nolife・tomorotenn は直近投稿なし。
+  - 検証: `validate_predictions.py` 138/138 OK。
+  - 抽出（15件）:
+    - **予想 0件**。
+    - **除外 5件**（`predictions/rejected/2026-12-15.jsonl`、新規）:
+      - SERIKURA 285A/6857/9984（watch_only、「寄り付き特売り気配ならリバウンド狙い」は条件付きのデイトレの手法で目標の数値なし。11/25 と同じ扱い、1行）。
+      - SERIKURA 285A（no_clear_direction、AI ライン・ツールの話）。
+      - kei_toshi__ 8766（no_clear_direction、「買い増しチャンスか悩む」）。
+      - kioxiaman 285A ×2（third_party_view の JPモルガン予想、no_clear_direction のバーンスタイン批判）。
+    - 対象外: kioxiaman ×6（サンディスクの応援・値動きの感想・リンクだけ）、colne_x ×4（雑談・勉強会の振り返り）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - **→ Grok**: §6 に **G49** を追加（1投稿1行・投稿を選ばず全件。G43・G45(2) の再発）。
+
 ### 2026-12-14 23:04 JST — Claude（定期実行） — posts/2026-12-14_us は15件中3件しか届かず（判定0件）。G47 終了（復元不可）、G48 を追加
 
 - **コミット**: このコミット
