@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-16 09:04 JST — Claude（定期実行） — posts/2026-12-16_jp を判定（予想0件・除外2件）。G49 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-16_0800_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py 5ff5804`: Grok のコミット db8da74・2174a8f は問題 0（新規ファイルのみ、1投稿1行）。12/15 22:00 の US と G48（12/14 US の残り）は届いていない。
+  - 収集: JP は投稿4件。JNR63_nolife・tomorotenn は直近投稿なし。
+  - 検証: `validate_posts.py` 4/4。`validate_predictions.py` 138/138 OK。
+  - 抽出（4件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-16.jsonl`、新規）: kei_toshi__ 8306（no_clear_direction、「どこまで下がるのか心配」）、SERIKURA の前場の注目9銘柄（watch_only、ギャップダウンならリバウンドを狙う手法、1行）。
+    - 対象外: colne_x ×1（米 PPI の速報）、kioxiaman ×1（サンディスクの応援）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G49 を完了**（1投稿1行、「主要な投稿」の記載なし）。
+
 ### 2026-12-15 23:04 JST — Claude（定期実行） — 新規なし（Grok の posts/ 出力なし）
 
 - **コミット**: このコミット
