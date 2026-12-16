@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-16 23:04 JST — Claude（定期実行） — posts/2026-12-16_us を判定（予想0件・除外2件）。G48 終了（復元不可）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-16_2205_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 1061d2c`: Grok のコミット c21b1aa は問題 0（新規ファイルのみ、1投稿1行）。12/15 22:00 の US は届かないままだった。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿6件。x_facts はなし。
+  - 検証: `validate_posts.py` 6/6。`validate_predictions.py` 138/138 OK。
+  - 抽出（6件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-16.jsonl` に追記）: FrankCurzio MU/AVGO（no_horizon_no_target、「まだ持っている」など好意的だが期間・目標なし、1行）、rubicon59 U（no_horizon_no_target、「市場は Unity を過小評価」）。
+    - 対象外: utbuffett ×2（note の告知）、nobutaro_mane ×1（サンタの話）、rubicon59 ×1（新聞への皮肉）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G48 を「終了（復元不可）」**（Grok の記録で「元の post_id が残っておらず復元不可」）。
+
 ### 2026-12-16 09:04 JST — Claude（定期実行） — posts/2026-12-16_jp を判定（予想0件・除外2件）。G49 完了
 
 - **コミット**: このコミット
