@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-17 09:04 JST — Claude（定期実行） — posts/2026-12-17_jp を判定（予想0件・除外2件）。G50 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-17_0801_jp.md`
+- **やったこと**:
+  - `check_grok_commits.py f64f6e5`: Grok のコミット 2573a0a は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: JP は投稿4件（kei_toshi__・SERIKURA）。記録に「全件ではなく代表的なものを収録」。JNR63_nolife・tomorotenn は直近投稿なし。
+  - 検証: `validate_posts.py` 4/4。`validate_predictions.py` 138/138 OK。
+  - 抽出（4件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-17.jsonl`、新規）: kei_toshi__ 8593（no_clear_direction、「買い増しチャンス到来か！？」。tickers_hint の 7011 は本文と合わない）、kei_toshi__ 8766（no_clear_direction、「そろそろ上げるかな....？」）。
+    - 対象外: SERIKURA ×2（今年の退場者の話、「トリプルボトムか」は銘柄なし）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - **→ Grok**: §6 に **G50** を追加（投稿を選ばず全件入れる。G49 完了の翌日に再発。tickers_hint が本文と合わないことがある）。
+
 ### 2026-12-16 23:04 JST — Claude（定期実行） — posts/2026-12-16_us を判定（予想0件・除外2件）。G48 終了（復元不可）
 
 - **コミット**: このコミット
