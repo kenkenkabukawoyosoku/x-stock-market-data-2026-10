@@ -53,7 +53,7 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 - **やったこと**:
   - `check_grok_commits.py 92a4118`: Grok のコミット a26db90 は問題 0（新規ファイルのみ、1投稿1行）。
   - 収集: US は投稿3件。記録に「全件ではなく主要なものを記録」。KimizqSmile は投稿0件。
-  - 検証: `validate_posts.py` **1/3**（1・2行目の collected_at が posted_at より前。2件とも株と無関係なので判定に影響なし）。`validate_predictions.py` 138/138 OK。
+  - 検証: `validate_posts.py` **1/3**（1・2行目の collected_at が posted_at より前。collected_at が 3件とも `13:05:00+09:00` で、UTC の時刻に +09:00 を付けた間違いと見る。2件とも株と無関係なので判定に影響なし）。`validate_predictions.py` 138/138 OK。
   - 抽出（3件）:
     - **予想 0件**。
     - **除外 1件**（`predictions/rejected/2026-12-17.jsonl` に追記）: FrankCurzio の住宅不況・景気後退の警告（no_instrument、経済全体の話）。
