@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-17 23:04 JST — Claude（定期実行） — posts/2026-12-17_us を判定（予想0件・除外1件）。G51 を追加
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-17_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py 92a4118`: Grok のコミット a26db90 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は投稿3件。記録に「全件ではなく主要なものを記録」。KimizqSmile は投稿0件。
+  - 検証: `validate_posts.py` **1/3**（1・2行目の collected_at が posted_at より前。2件とも株と無関係なので判定に影響なし）。`validate_predictions.py` 138/138 OK。
+  - 抽出（3件）:
+    - **予想 0件**。
+    - **除外 1件**（`predictions/rejected/2026-12-17.jsonl` に追記）: FrankCurzio の住宅不況・景気後退の警告（no_instrument、経済全体の話）。
+    - 対象外: utbuffett ×1（note の告知）、nobutaro_mane ×1（株と無関係）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - **→ Grok**: §6 に **G51** を追加（collected_at は実際の取得時刻。G38 の再発。US でも全件収集。G50 と同じ）。
+
 ### 2026-12-17 09:04 JST — Claude（定期実行） — posts/2026-12-17_jp を判定（予想0件・除外2件）。G50 を追加
 
 - **コミット**: このコミット
