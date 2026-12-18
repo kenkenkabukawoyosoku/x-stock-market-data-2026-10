@@ -46,6 +46,21 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-18 23:04 JST — Claude（定期実行） — posts/2026-12-18_us を判定（予想0件・除外3件）。G51 完了
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-18_2200_us.md`
+- **やったこと**:
+  - `check_grok_commits.py c0ca088`: Grok のコミット ca57c7f は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿9件。
+  - 検証: `validate_posts.py` 9/9（collected_at は 22:05+09:00 で正しい）。`validate_predictions.py` 138/138 OK。
+  - 抽出（9件）:
+    - **予想 0件**。
+    - **除外 3件**（`predictions/rejected/2026-12-18.jsonl` に追記）: FrankCurzio MU（no_horizon_no_target、「持ち続けている」）、BearBullTraders NVDA（post_hoc_report、オプションの含み益の報告）、rubicon59 LFTO（no_horizon_no_target、割安という見方）。
+    - 対象外: utbuffett ×5（政治の話・返信・note の告知・「要人買い増し」の一言）、nobutaro_mane ×1（住宅ローン控除の話）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。
+  - §6 の表: **G51 を完了**（collected_at が正しい JST、選別の記載なし）。
+
 ### 2026-12-18 09:04 JST — Claude（定期実行） — posts/2026-12-18_jp を判定（予想0件・除外2件）。G50 完了
 
 - **コミット**: このコミット
