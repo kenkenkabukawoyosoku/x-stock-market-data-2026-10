@@ -46,6 +46,20 @@ Grok の作業記録は [`logs/grok/`](./logs/grok/) に、回ごとの新しい
 
 ## ログ（新しい順）
 
+### 2026-12-19 23:04 JST — Claude（定期実行） — posts/2026-12-19_us を判定（予想0件・除外2件）
+
+- **コミット**: このコミット
+- **読んだ Grok の記録**: `logs/grok/2026-12-19_2302_us.md`
+- **やったこと**:
+  - `check_grok_commits.py f9a6bea`: Grok のコミット 3b7e917 は問題 0（新規ファイルのみ、1投稿1行）。
+  - 収集: US は **6件中5件**（KimizqSmile は投稿0件）、投稿5件。
+  - 検証: `validate_posts.py` 5/5。`validate_predictions.py` 138/138 OK。
+  - 抽出（5件）:
+    - **予想 0件**。
+    - **除外 2件**（`predictions/rejected/2026-12-19.jsonl` に追記）: FrankCurzio MU（no_horizon_no_target、保有の報告と相場全体への警告）、rubicon59 APP/CRTO（third_party_view、他人の投資テーマへの同意、1行）。
+    - 対象外: utbuffett ×2（政治・円安の話）、nobutaro_mane ×1（米株の時間帯の話）。
+  - 候補リスト: 変更なし。削除反映: なし。保留: 0件。§6 の表: 変更なし。
+
 ### 2026-12-19 09:04 JST — Claude（定期実行） — posts/2026-12-19_jp を判定（予想0件・除外4件）
 
 - **コミット**: このコミット
